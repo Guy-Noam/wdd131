@@ -93,6 +93,47 @@ footer {
     background-color: var(--section-color);
 }
 
+.color-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.color-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.color-swatch {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+.orange {
+    background-color: #F28C28;
+}
+
+.green {
+    background-color: #0F7135;
+}
+
+.white {
+    background-color: #FFFFFF;
+}
+
+.dark-gray {
+    background-color: #333333;
+}
+
+.light-gray {
+    background-color: #F5F5F5;
+}
+
 @media screen and (max-width: 480px) {
     section {
         padding: 1rem;
