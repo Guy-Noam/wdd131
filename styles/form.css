@@ -1,15 +1,17 @@
+
 :root {
     --primary-color: #174A6E;
     --secondary-color: #E8F1F5;
     --accent-color: #F2B134;
     --text-color: #222222;
     --background-color: #F5F7F8;
+
     --white-color: #FFFFFF;
     --border-color: #B8CBD5;
     --input-border-color: #999999;
     --hover-color: #10364F;
-    --shadow-color: #000000;
-    --shadow-opacity: 0.1;
+
+    --shadow: 0 2px 8px #0000001A;
 }
 
 * {
@@ -46,7 +48,7 @@ form {
     background-color: var(--white-color);
     padding: 1.5rem;
     border-radius: 10px;
-    box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+    box-shadow: var(--shadow);
 }
 
 fieldset {
@@ -157,5 +159,24 @@ textarea:focus {
 
     h1 {
         font-size: 2.2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    main {
+        margin: 1rem auto;
+        padding: 0.7rem;
+    }
+
+    form {
+        padding: 1rem;
+    }
+
+    fieldset {
+        padding: 0.8rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
     }
 }
